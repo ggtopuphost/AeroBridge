@@ -1,0 +1,16 @@
+{
+  "key.aerobridge.straight": "Toggle Straight Bridge",
+  "key.aerobridge.straight_hold": "Hold Straight Bridge",
+  "key.aerobridge.zigzag": "Zigzag Bridge",
+  "key.aerobridge.diagonal": "Diagonal Bridge",
+  "key.aerobridge.stair": "Stair Bridge",
+  "key.aerobridge.up": "Up Bridge",
+  "key.aerobridge.down": "Down Bridge",
+  "key.aerobridge.ninja": "Ninja Bridge",
+  "key.aerobridge.custom": "Custom Bridge",
+  "key.aerobridge.left": "Left Bridge",
+  "key.aerobridge.right": "Right Bridge",
+  "key.aerobridge.gui": "Open AeroBridge menu",
+  "key.aerobridge.stop": "Emergency Stop",
+  "key.category.aerobridge.main": "AeroBridge"
+}

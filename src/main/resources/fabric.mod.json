@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "aerobridge",
+  "version": "${version}",
+  "name": "AeroBridge",
+  "description": "Client-side automated bridging. Use only where server rules allow.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.aerobridge.client.AeroBridgeClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
